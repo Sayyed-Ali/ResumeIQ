@@ -13,9 +13,10 @@ APP_VERSION='1.0.0'
 APP_DESCRIPTION='analyse resumes against job desciption using NLP + ML'
 
 ALLOWED_ORIGINS = [
-    "http://localhost:5173",    # vite dev server
-    "http://localhost:3000",    # create react app fallback
-    "http://127.0.0.1:5173",    
+    # "http://localhost:5173",    # vite dev server
+    # "http://localhost:3000",    # create react app fallback
+    # "http://127.0.0.1:5173", 
+    "https://resumeiq2026.streamlit.app/"   
 ]
 
 # file
